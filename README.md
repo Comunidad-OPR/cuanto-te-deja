@@ -18,7 +18,7 @@ Vender más y ganar más no son lo mismo. Un descuento, un cliente grande que pi
 <picture><source media="(max-width: 600px)" srcset="arte/cuanto-te-deja-instala-cel.webp"><img src="arte/cuanto-te-deja-instala.webp" width="100%" alt="Tres pasos: descarga el ZIP, prende Code execution and file creation y súbela en Plugins, Add, Upload plugin."></picture>
 
 1. [Descarga el ZIP](https://github.com/Comunidad-OPR/cuanto-te-deja/releases/latest/download/cuanto-te-deja.zip) y no lo descomprimas.
-2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation**.
+2. Entra a [claude.ai](https://claude.ai) desde tu computadora. En **Settings > Capabilities**, prende **Code execution and file creation** (en algunas cuentas se llama **Create and edit files**).
 3. Abre **Plugins > Add > Upload plugin** y sube el ZIP. Si tu menú dice **Customize**, entra a **Skills**, toca **+**, **Create skill** y **Upload a skill**.
 
 Luego abre un chat y cuéntale tu caso con números:
@@ -51,7 +51,7 @@ La respuesta en una frase, la cuenta para que la revises y qué haría con eso. 
 
 El que más compra es el que menos deja, porque pide 16 entregas.
 
-Y en la de cuánto preparar, a la fonda que le piden 50 en promedio le dice que haga **43**: gana 20 con la que vende y pierde 60 con la que tira, así que haciendo 43 le quedan $830 al día en lugar de $740. También te da el margen en el que casi da lo mismo, para que redondees con tu experiencia. Hay [otros datos inventados](ejemplos/lo-que-te-pidieron.csv) para probarla.
+Y en la de cuánto preparar, a la fonda que le piden 50 en promedio le dice que haga **44**: gana 20 con la que vende y pierde 60 con la que tira, así que haciendo 44 le quedan $827 al día, y haciendo 50 le quedarían $773. También te da el margen en el que casi da lo mismo, para que redondees con tu experiencia. Es la cuenta de [estos datos inventados](ejemplos/lo-que-te-pidieron.csv), con costo de $60 y precio de $80, para que la pruebes tú.
 
 ## Las seis cuentas
 
