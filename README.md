@@ -1,11 +1,12 @@
 <picture><source media="(max-width: 600px)" srcset="arte/cuanto-te-deja-portada-cel.webp"><img src="arte/cuanto-te-deja-portada.webp" width="100%" alt="Cuánto te deja, skill gratis de OPR. Un producto de 100 que cuesta 60 deja 40. Con 20 por ciento de descuento deja 20, así que hay que vender el doble."></picture>
 
 <p align="center">
-  <a href="https://github.com/Comunidad-OPR/cuanto-te-deja/releases/latest/download/cuanto-te-deja.zip"><img src="arte/boton-descargar-azul.webp" height="52" alt="Descargar gratis"></a>
-  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usarla en ChatGPT"></a>
+  <a href="#instálala-en-claude"><img src="arte/boton-descargar-azul.webp" height="52" alt="Instalar en Claude"></a>
+  <a href="#úsala-en-chatgpt"><img src="arte/boton-copiar.webp" height="52" alt="Usar en ChatGPT"></a>
 </p>
 
-<p align="center">Para descargarla no necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center">Gratis. No necesitas cuenta de GitHub ni saber programar.</p>
+<p align="center"><sub>Proyecto independiente de OPR Solutions. No está afiliado a Anthropic ni a OpenAI, ni respaldado por ellos.</sub></p>
 
 **Seis cuentas que casi siempre se hacen a ojo: descuentos, clientes con entregas, qué hacer primero, cuánto preparar, proveedores y anuncios.**
 
@@ -31,7 +32,7 @@ Puedes escribir los números o subir tu tabla. ¿Quieres probar la de clientes? 
 
 ## Úsala en ChatGPT
 
-Ahí no se instala. Sube el ZIP a un chat nuevo y escribe:
+Ahí no se instala. [Descarga el ZIP](https://github.com/Comunidad-OPR/cuanto-te-deja/releases/latest/download/cuanto-te-deja.zip), súbelo a un chat nuevo y escribe:
 
 ```
 Abre este ZIP, lee SKILL.md y sigue sus instrucciones. Vendo a 100 algo que me cuesta 60 y quiero dar 20 por ciento de descuento. Vendo 50 al mes.
